@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Ejercicio6PRACT7_6439050</name>
+    </assembly>
+    <members>
+        <member name="T:Ejercicio6PRACT7_6439050.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+    </members>
+</doc>
